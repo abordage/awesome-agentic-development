@@ -2,5 +2,42 @@
 $schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
 
 categories:
-  - name: Agentic Development
-    description: "Methodologies, spec-driven kits, and process skill packs for coding agents"
+  - name: Methodologies
+    description: "Whole-cycle methods with phases, roles, and gates"
+    repos:
+      - url: https://github.com/obra/superpowers
+        description: "Runs a full development methodology through composable skills"
+      - url: https://github.com/bmad-code-org/BMAD-METHOD
+        description: "Turns an idea or change request into working software"
+      - url: https://github.com/garrytan/gstack
+        description: "Reviews, tests, and ships agent-written code with evidence"
+      - url: https://github.com/EveryInc/compound-engineering-plugin
+        description: "Runs brainstorm, plan, build, and review loops"
+      - url: https://github.com/SuperClaude-Org/SuperClaude_Framework
+        description: "Adds commands, agents, and modes to Claude Code"
+      - url: https://github.com/google/elephant-goldfish-model
+        description: "Drafts a spec and reviews it with fresh eyes"
+      - url: https://github.com/open-gsd/gsd-core
+        description: "Drives discuss, plan, execute, verify, and ship phases"
+
+  - name: Spec Kits
+    description: "Spec, plan, and task kits"
+    repos:
+      - url: https://github.com/github/spec-kit
+        description: "Gives structured processes, templates, and documented outcomes"
+      - url: https://github.com/Fission-AI/OpenSpec
+        description: "Keeps proposal, specs, design, and tasks in change folders"
+      - url: https://github.com/buildermethods/agent-os
+        description: "Extracts codebase standards and shapes better specs"
+
+  - name: Process Skills
+    description: "Large skill packs for the development process"
+    repos:
+      - url: https://github.com/mattpocock/skills
+        description: "Composable skills for spec, TDD, review, and architecture"
+      - url: https://github.com/affaan-m/ECC
+        description: "Plans, tests, reviews, and remembers engineering work"
+      - url: https://github.com/addyosmani/agent-skills
+        description: "Skills and commands for spec, plan, build, review, and ship"
+      - url: https://github.com/wshobson/agents
+        description: "Plugins, agents, and skills written once for several harnesses"
