@@ -19,6 +19,20 @@ categories:
         description: "Drafts a spec and reviews it with fresh eyes"
       - url: https://github.com/open-gsd/gsd-core
         description: "Drives discuss, plan, execute, verify, and ship phases"
+      - url: https://github.com/awslabs/aidlc-workflows
+        description: "Runs a gated delivery lifecycle with agents and gates"
+      - url: https://github.com/sdi2200262/agentic-project-management
+        description: "Writes a spec and plan, then manages workers"
+      - url: https://github.com/GanyuanRan/Aegis
+        description: "Makes agents plan from a baseline and prove work with evidence"
+      - url: https://github.com/modu-ai/moai-adk
+        description: "Runs plan, implement, verify, independent review, and land"
+      - url: https://github.com/gmickel/flow-next
+        description: "Turns a feature request into a reviewed pull request"
+      - url: https://github.com/maxritter/qualitylayer
+        description: "Plans, implements, and verifies a change before the PR"
+      - url: https://github.com/automazeio/ccpm
+        description: "Turns a PRD into GitHub issues and parallel agent work"
 
   - name: Spec Kits
     description: "Spec, plan, and task kits"
@@ -29,6 +43,18 @@ categories:
         description: "Keeps proposal, specs, design, and tasks in change folders"
       - url: https://github.com/buildermethods/agent-os
         description: "Extracts codebase standards and shapes better specs"
+      - url: https://github.com/gemini-cli-extensions/conductor
+        description: "Specifies, plans, and implements a software feature"
+      - url: https://github.com/gotalab/cc-sdd
+        description: "Turns approved specs into reviewed implementation work"
+      - url: https://github.com/open-kitty/spec-kitty
+        description: "Keeps specs, plans, tasks, reviews, and merges in Git"
+      - url: https://github.com/zhu1090093659/spec_driven_develop
+        description: "Analyzes a repo, writes a plan, and tracks the work"
+      - url: https://github.com/kaochenlong/spectra-app
+        description: "Proposes, implements, verifies, and archives spec changes"
+      - url: https://github.com/eyaltoledano/claude-task-master
+        description: "Parses a PRD into tasks and tracks the next step"
 
   - name: Process Skills
     description: "Large skill packs for the development process"
@@ -41,3 +67,9 @@ categories:
         description: "Skills and commands for spec, plan, build, review, and ship"
       - url: https://github.com/wshobson/agents
         description: "Plugins, agents, and skills written once for several harnesses"
+      - url: https://github.com/dzhng/skills
+        description: "Skills for specs, unattended builds, review, and curation"
+      - url: https://github.com/owainlewis/blueprint
+        description: "Skills for spec, plan, build, test, and review"
+      - url: https://github.com/seropaski/lets-build
+        description: "Skills for plan, implement, review, and ship"
