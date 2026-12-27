@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-agentic-development?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-30-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-agentic-development?color=blue)](https://github.com/abordage/awesome-agentic-development/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-1,803,548-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-1,803,675-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-agentic-development)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -32,10 +32,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,394`
 - Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,317`
 - Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,562`
-- Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,035`
+- Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,039`
 - Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,617`
 - Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,522`
-- Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,358`
+- Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,480`
 - Writes a spec and plan, then manages workers [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management) ☆`2,466`
 - Plans, implements, and verifies a change before the PR [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ☆`2,192`
 - Makes agents plan from a baseline and prove work with evidence [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ☆`1,474`
@@ -45,7 +45,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 - Gives structured processes, templates, and documented outcomes [github/spec-kit](https://github.com/github/spec-kit) ☆`157,009`
 - Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`77,856`
-- Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,666`
+- Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,667`
 - Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,708`
 - Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,929`
 - Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,819`
@@ -78,13 +78,13 @@ The list selects live projects by topic and activity. Repository code, dependenc
 1. Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`77,856`
 1. Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,394`
 1. Plugins, agents, and skills written once for several harnesses [wshobson/agents](https://github.com/wshobson/agents) ☆`44,124`
-1. Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,666`
+1. Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,667`
 1. Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,317`
 1. Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,562`
-1. Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,035`
+1. Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,039`
 1. Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,617`
 1. Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,522`
-1. Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,358`
+1. Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,480`
 1. Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,708`
 1. Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,929`
 1. Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,819`
