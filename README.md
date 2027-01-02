@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-agentic-development?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-30-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-agentic-development?color=blue)](https://github.com/abordage/awesome-agentic-development/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-1,818,972-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-1,821,401-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-agentic-development)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -27,38 +27,38 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 ## Methodologies
 
-- Runs a full development methodology through composable skills [obra/superpowers](https://github.com/obra/superpowers) ☆`346,452`
-- Reviews, tests, and ships agent-written code with evidence [garrytan/gstack](https://github.com/garrytan/gstack) ☆`146,655`
-- Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,581`
-- Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,785`
-- Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,599`
+- Runs a full development methodology through composable skills [obra/superpowers](https://github.com/obra/superpowers) ☆`346,808`
+- Reviews, tests, and ships agent-written code with evidence [garrytan/gstack](https://github.com/garrytan/gstack) ☆`146,763`
+- Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,604`
+- Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,830`
+- Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,602`
 - Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,036`
-- Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,754`
-- Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,526`
-- Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,675`
-- Writes a spec and plan, then manages workers [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management) ☆`2,468`
-- Plans, implements, and verifies a change before the PR [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ☆`2,200`
-- Makes agents plan from a baseline and prove work with evidence [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ☆`1,481`
+- Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,785`
+- Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,527`
+- Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,688`
+- Writes a spec and plan, then manages workers [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management) ☆`2,466`
+- Plans, implements, and verifies a change before the PR [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ☆`2,202`
+- Makes agents plan from a baseline and prove work with evidence [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ☆`1,487`
 - Runs plan, implement, verify, independent review, and land [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) ☆`1,285`
 - Turns a feature request into a reviewed pull request [gmickel/flow-next](https://github.com/gmickel/flow-next) ☆`739`
 ## Spec Kits
 
-- Gives structured processes, templates, and documented outcomes [github/spec-kit](https://github.com/github/spec-kit) ☆`157,742`
-- Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`78,132`
+- Gives structured processes, templates, and documented outcomes [github/spec-kit](https://github.com/github/spec-kit) ☆`157,878`
+- Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`78,170`
 - Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,689`
-- Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,715`
-- Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,931`
-- Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,826`
-- Keeps specs, plans, tasks, reviews, and merges in Git [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) ☆`1,810`
+- Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,714`
+- Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,933`
+- Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,828`
+- Keeps specs, plans, tasks, reviews, and merges in Git [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) ☆`1,813`
 - Analyzes a repo, writes a plan, and tracks the work [zhu1090093659/spec_driven_develop](https://github.com/zhu1090093659/spec_driven_develop) ☆`991`
 - Proposes, implements, verifies, and archives spec changes [kaochenlong/spectra-app](https://github.com/kaochenlong/spectra-app) ☆`793`
 ## Process Skills
 
-- Composable skills for spec, TDD, review, and architecture [mattpocock/skills](https://github.com/mattpocock/skills) ☆`363,187`
-- Plans, tests, reviews, and remembers engineering work [affaan-m/ECC](https://github.com/affaan-m/ECC) ☆`332,529`
-- Skills and commands for spec, plan, build, review, and ship [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ☆`127,677`
-- Plugins, agents, and skills written once for several harnesses [wshobson/agents](https://github.com/wshobson/agents) ☆`44,307`
-- Skills for specs, unattended builds, review, and curation [dzhng/skills](https://github.com/dzhng/skills) ☆`1,558`
+- Composable skills for spec, TDD, review, and architecture [mattpocock/skills](https://github.com/mattpocock/skills) ☆`364,264`
+- Plans, tests, reviews, and remembers engineering work [affaan-m/ECC](https://github.com/affaan-m/ECC) ☆`332,970`
+- Skills and commands for spec, plan, build, review, and ship [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ☆`127,798`
+- Plugins, agents, and skills written once for several harnesses [wshobson/agents](https://github.com/wshobson/agents) ☆`44,332`
+- Skills for specs, unattended builds, review, and curation [dzhng/skills](https://github.com/dzhng/skills) ☆`1,557`
 - Skills for spec, plan, build, test, and review [owainlewis/blueprint](https://github.com/owainlewis/blueprint) ☆`467`
 - Skills for plan, implement, review, and ship [seropaski/lets-build](https://github.com/seropaski/lets-build) ☆`382`
 
@@ -69,30 +69,30 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Composable skills for spec, TDD, review, and architecture [mattpocock/skills](https://github.com/mattpocock/skills) ☆`363,187`
-1. Runs a full development methodology through composable skills [obra/superpowers](https://github.com/obra/superpowers) ☆`346,452`
-1. Plans, tests, reviews, and remembers engineering work [affaan-m/ECC](https://github.com/affaan-m/ECC) ☆`332,529`
-1. Gives structured processes, templates, and documented outcomes [github/spec-kit](https://github.com/github/spec-kit) ☆`157,742`
-1. Reviews, tests, and ships agent-written code with evidence [garrytan/gstack](https://github.com/garrytan/gstack) ☆`146,655`
-1. Skills and commands for spec, plan, build, review, and ship [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ☆`127,677`
-1. Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`78,132`
-1. Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,581`
-1. Plugins, agents, and skills written once for several harnesses [wshobson/agents](https://github.com/wshobson/agents) ☆`44,307`
-1. Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,785`
+1. Composable skills for spec, TDD, review, and architecture [mattpocock/skills](https://github.com/mattpocock/skills) ☆`364,264`
+1. Runs a full development methodology through composable skills [obra/superpowers](https://github.com/obra/superpowers) ☆`346,808`
+1. Plans, tests, reviews, and remembers engineering work [affaan-m/ECC](https://github.com/affaan-m/ECC) ☆`332,970`
+1. Gives structured processes, templates, and documented outcomes [github/spec-kit](https://github.com/github/spec-kit) ☆`157,878`
+1. Reviews, tests, and ships agent-written code with evidence [garrytan/gstack](https://github.com/garrytan/gstack) ☆`146,763`
+1. Skills and commands for spec, plan, build, review, and ship [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ☆`127,798`
+1. Keeps proposal, specs, design, and tasks in change folders [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) ☆`78,170`
+1. Turns an idea or change request into working software [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ☆`57,604`
+1. Plugins, agents, and skills written once for several harnesses [wshobson/agents](https://github.com/wshobson/agents) ☆`44,332`
+1. Drafts a spec and reviews it with fresh eyes [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ☆`28,830`
 1. Parses a PRD into tasks and tracks the next step [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ☆`28,689`
-1. Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,599`
+1. Runs brainstorm, plan, build, and review loops [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) ☆`26,602`
 1. Adds commands, agents, and modes to Claude Code [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) ☆`24,036`
-1. Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,754`
-1. Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,526`
-1. Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,675`
-1. Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,715`
-1. Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,931`
-1. Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,826`
-1. Writes a spec and plan, then manages workers [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management) ☆`2,468`
-1. Plans, implements, and verifies a change before the PR [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ☆`2,200`
-1. Keeps specs, plans, tasks, reviews, and merges in Git [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) ☆`1,810`
-1. Skills for specs, unattended builds, review, and curation [dzhng/skills](https://github.com/dzhng/skills) ☆`1,558`
-1. Makes agents plan from a baseline and prove work with evidence [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ☆`1,481`
+1. Drives discuss, plan, execute, verify, and ship phases [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) ☆`12,785`
+1. Turns a PRD into GitHub issues and parallel agent work [automazeio/ccpm](https://github.com/automazeio/ccpm) ☆`8,527`
+1. Runs a gated delivery lifecycle with agents and gates [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) ☆`7,688`
+1. Extracts codebase standards and shapes better specs [buildermethods/agent-os](https://github.com/buildermethods/agent-os) ☆`5,714`
+1. Specifies, plans, and implements a software feature [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) ☆`3,933`
+1. Turns approved specs into reviewed implementation work [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) ☆`3,828`
+1. Writes a spec and plan, then manages workers [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management) ☆`2,466`
+1. Plans, implements, and verifies a change before the PR [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ☆`2,202`
+1. Keeps specs, plans, tasks, reviews, and merges in Git [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) ☆`1,813`
+1. Skills for specs, unattended builds, review, and curation [dzhng/skills](https://github.com/dzhng/skills) ☆`1,557`
+1. Makes agents plan from a baseline and prove work with evidence [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ☆`1,487`
 1. Runs plan, implement, verify, independent review, and land [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk) ☆`1,285`
 
 
